@@ -1,0 +1,74 @@
+{
+    "gerai": [
+        {
+            "id": "G001",
+            "nama": "Warung Kopi Kenangan",
+            "lokasi": "dano",
+            "kategori": ["Minum", "Semua"],
+            "harga_mulai": "10k",
+            "buka_pkl": "08.00-22.00",
+            "rating": 4.5,
+            "image": "https://blogger.googleusercontent.com/img/a/AVvXsEgl1cRZXROBMkQ_MGlG8JHe2OlSC0PgJve7OPilJ9ShsH4D35h5q5SoizMEboV1uRjoSnOWos9xtD5qGWCMiBdmwsGZoSvbkjoJBqqr2zaNjqSHOj-fQVQItRpd1HTZejaPA8gnKfFCnFYrNCvb-1rDf-pGCak5Mn9nWdfMJr_06fbDox2NDgPn6bNl4H4"
+        },
+        {
+            "id": "G002",
+            "nama": "Bubur Ayam Bandung UPI",
+            "lokasi": "angkrek",
+            "kategori": ["Makan", "Semua"],
+            "harga_mulai": "8k",
+            "buka_pkl": "18.00-21.00",
+            "rating": 0,
+            "image": "https://blogger.googleusercontent.com/img/a/AVvXsEgl1cRZXROBMkQ_MGlG8JHe2OlSC0PgJve7OPilJ9ShsH4D35h5q5SoizMEboV1uRjoSnOWos9xtD5qGWCMiBdmwsGZoSvbkjoJBqqr2zaNjqSHOj-fQVQItRpd1HTZejaPA8gnKfFCnFYrNCvb-1rDf-pGCak5Mn9nWdfMJr_06fbDox2NDgPn6bNl4H4"
+        },
+        {
+            "id": "G003",
+            "nama": "Kedai Bakso Juara",
+            "lokasi": "pajaji",
+            "kategori": ["Mie/Bakso", "Makan", "Semua"],
+            "harga_mulai": "15k",
+            "buka_pkl": "10.00-20.00",
+            "rating": 4.8,
+            "image": "https://blogger.googleusercontent.com/img/a/AVvXsEgl1cRZXROBMkQ_MGlG8JHe2OlSC0PgJve7OPilJ9ShsH4D35h5q5SoizMEboV1uRjoSnOWos9xtD5qGWCMiBdmwsGZoSvbkjoJBqqr2zaNjqSHOj-fQVQItRpd1HTZejaPA8gnKfFCnFYrNCvb-1rDf-pGCak5Mn9nWdfMJr_06fbDox2NDgPn6bNl4H4"
+        }
+       
+    ],
+   
+    "produk": [
+        {
+            "id": "P001",
+            "gerai_id": "G001",
+            "nama": "Kopi Susu Original",
+            "harga": 18000
+        },
+        {
+            "id": "P002",
+            "gerai_id": "G001",
+            "nama": "Croissant Coklat",
+            "harga": 15000
+        },
+        {
+            "id": "P003",
+            "gerai_id": "G002",
+            "nama": "Red Velvet Cake",
+            "harga": 35000
+        },
+        {
+            "id": "P004",
+            "gerai_id": "G002",
+            "nama": "Roti Keju Panggang",
+            "harga": 12000
+        },
+        {
+            "id": "P005",
+            "gerai_id": "G003",
+            "nama": "Bakso Urat Jumbo",
+            "harga": 25000
+        },
+        {
+            "id": "P006",
+            "gerai_id": "G003",
+            "nama": "Es Teh Manis",
+            "harga": 7000
+        }
+    ]
+}
